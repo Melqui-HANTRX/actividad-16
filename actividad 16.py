@@ -72,3 +72,4 @@ while True:
                 print("Opción no válida.\n")
     except ValueError:
         print("Error: Debes ingresar un número entero.\n")
+
